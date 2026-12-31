@@ -1,0 +1,389 @@
+{
+  "note": "폴더별로 나와야 하는 패키지. scope=dev 는 개발용 의존성 제외 설정이면 나오지 않는다. vulnerable 은 OSV 에 취약점이 등록된 버전인지(2026-12-31 조회).",
+  "folders": {
+    "npm-lock-v3": {
+      "lock": "package-lock.json",
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.17.20",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "@sideway/formula",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "mkdirp",
+          "version": "0.5.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minimist",
+          "version": "0.0.8",
+          "relation": "transitive",
+          "parent": "mkdirp",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "is-number",
+          "version": "7.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "ansi-regex",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "npm-lock-v1": {
+      "lock": "package-lock.json",
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.17.19",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "@sideway/formula",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "mkdirp",
+          "version": "0.5.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minimist",
+          "version": "0.0.8",
+          "relation": "transitive",
+          "parent": "mkdirp",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "is-number",
+          "version": "7.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "ansi-regex",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "npm-shrinkwrap": {
+      "lock": "npm-shrinkwrap.json",
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.17.15",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "@sideway/formula",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "mkdirp",
+          "version": "0.5.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minimist",
+          "version": "0.0.8",
+          "relation": "transitive",
+          "parent": "mkdirp",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "is-number",
+          "version": "7.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "ansi-regex",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "npm-nolock": {
+      "lock": null,
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.17.14",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "@sideway/formula",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "mkdirp",
+          "version": "0.5.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minimist",
+          "version": "0.0.8",
+          "relation": "transitive",
+          "parent": "mkdirp",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "is-number",
+          "version": "7.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "ansi-regex",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "yarn-classic": {
+      "lock": "yarn.lock",
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.17.11",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "@sideway/formula",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "mkdirp",
+          "version": "0.5.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minimist",
+          "version": "0.0.8",
+          "relation": "transitive",
+          "parent": "mkdirp",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "is-number",
+          "version": "7.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "ansi-regex",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "yarn-berry": {
+      "lock": "yarn.lock",
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.17.13",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "@sideway/formula",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "mkdirp",
+          "version": "0.5.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minimist",
+          "version": "0.0.8",
+          "relation": "transitive",
+          "parent": "mkdirp",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "is-number",
+          "version": "7.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "ansi-regex",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "pnpm": {
+      "lock": "pnpm-lock.yaml",
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.17.5",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "@sideway/formula",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "mkdirp",
+          "version": "0.5.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minimist",
+          "version": "0.0.8",
+          "relation": "transitive",
+          "parent": "mkdirp",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "is-number",
+          "version": "7.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "ansi-regex",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    },
+    "bun": {
+      "lock": "bun.lock",
+      "packages": [
+        {
+          "name": "lodash",
+          "version": "4.17.10",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "@sideway/formula",
+          "version": "3.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "mkdirp",
+          "version": "0.5.1",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "minimist",
+          "version": "0.0.8",
+          "relation": "transitive",
+          "parent": "mkdirp",
+          "scope": "prod",
+          "vulnerable": true
+        },
+        {
+          "name": "is-number",
+          "version": "7.0.0",
+          "relation": "direct",
+          "scope": "prod",
+          "vulnerable": false
+        },
+        {
+          "name": "ansi-regex",
+          "version": "5.0.0",
+          "relation": "direct",
+          "scope": "dev",
+          "vulnerable": true
+        }
+      ]
+    }
+  }
+}

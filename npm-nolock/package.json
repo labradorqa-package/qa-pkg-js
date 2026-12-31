@@ -1,0 +1,15 @@
+{
+  "name": "qa-pkg-js-npm-nolock",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "lodash": "4.17.14",
+    "mkdirp": "0.5.1",
+    "@sideway/formula": "3.0.0",
+    "is-number": "7.0.0"
+  },
+  "devDependencies": {
+    "ansi-regex": "5.0.0"
+  }
+}
